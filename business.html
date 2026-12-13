@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business | Առցանց խանութ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">MY<span>STORE.</span></a>
+
+    <nav>
+        <a href="index.html">Գլխավոր</a>
+        <a href="#products">Ապրանքներ</a>
+        <a href="#about">Մեր մասին</a>
+        <a href="#contact">Կապ</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="status">ՕՆԼԱՅՆ ԽԱՆՈՒԹ</div>
+
+        <h1>Բարի գալուստ <span>մեր խանութ</span></h1>
+
+        <h2>Որակ, հարմարավետություն և վստահություն։</h2>
+
+        <p>
+            Բացահայտեք մեր ապրանքների տեսականին։
+            Ընտրեք ձեզ անհրաժեշտ ապրանքը և ուղարկեք պատվեր։
+        </p>
+
+        <a href="#products" class="primary-btn">
+            Դիտել ապրանքները →
+        </a>
+
+    </div>
+</section>
+
+<section class="section" id="products">
+
+    <div class="section-title">
+        <span>ՄԵՐ ՏԵՍԱԿԱՆԻՆ</span>
+        <h2>Հանրաճանաչ ապրանքներ</h2>
+        <p>Ընտրեք ձեր նախընտրած ապրանքը։</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card product">
+            <div class="product-icon">📓</div>
+            <h3>Գեղեցիկ նոթատետր</h3>
+            <p>Հարմար նոթատետր՝ գաղափարների և գրառումների համար։</p>
+            <strong>Գին՝ 2500 դրամ</strong>
+            <button onclick="order('Գեղեցիկ նոթատետր')">
+                Պատվիրել
+            </button>
+        </div>
+
+        <div class="service-card product">
+            <div class="product-icon">🖊️</div>
+            <h3>Գրիչ</h3>
+            <p>Հարմարավետ գրիչ՝ ամենօրյա օգտագործման համար։</p>
+            <strong>Գին՝ 800 դրամ</strong>
+            <button onclick="order('Գրիչ')">
+                Պատվիրել
+            </button>
+        </div>
+
+        <div class="service-card product">
+            <div class="product-icon">🎁</div>
+            <h3>Նոթատետր + Գրիչ</h3>
+            <p>Գեղեցիկ համադրություն՝ նվերի կամ անձնական օգտագործման համար։</p>
+            <strong>Գին՝ 3000 դրամ</strong>
+            <button onclick="order('Նոթատետր և գրիչ')">
+                Պատվիրել
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="section-title">
+        <h2>Մեր մասին</h2>
+        <p>
+            Մեր նպատակն է առաջարկել օգտակար և հետաքրքիր
+            ապրանքներ՝ հարմարավետ գնումների փորձով։
+        </p>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <div class="section-title">
+        <h2>Կապ մեզ հետ</h2>
+        <p>Հարցերի և պատվերների համար կապ հաստատեք մեզ հետ։</p>
+    </div>
+    <a href="index.html#contact" class="primary-btn">
+        Ուղարկել հաղորդագրություն →
+    </a>
+</section>
+
+<footer>
+    © 2026 MY STORE
+</footer>
+
+<script>
+function order(product) {
+    alert("Դուք ընտրել եք՝ " + product +
+          ". Պատվերի ձևակերպումը շուտով կավելացնենք։");
+}
+</script>
+
+</body>
+</html>
